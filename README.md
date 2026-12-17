@@ -1,5 +1,4 @@
-# 👋 Olá, eu sou o Augusto Whitaker!
-
+<h1 align="center">Olá, eu sou o Augusto Whitaker!</h1>
 <div align="center">
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=7289DA¢er=true&vCenter=true&multiline=true&width=600&height=100&lines=Transformando+ideias+em+cod%C3%ADgo!;Cientista+de+Dados+formado+pela+UFMS;SysAdmin+e+DevOps+no+proximo+n%C3%ADvel)
@@ -11,33 +10,33 @@
 
 ---
 
-## 🌟 Sobre mim
-
-- 🎓 Cientista de Dados - UFMS (Universidade Federal de Mato Grosso do Sul)
-- 🐍 Stack: **Python, Pandas, Matplotlib, NumPy, SQL, PostgreSQL**
-- 🐧 Usuário de **Debian 13** e **Ubuntu**
-- 🏠 Servidor próprio com serviços em produção
-- 📚 Aprendendo: **Docker, Nginx, AWS, Java, Spring Boot, SysAdmin**
-- 🎯 Próximos passos: **Certificações LPIC e AWS Cloud Practitioner**
-- 💬 Gateiro 😺 e amante da boa música 🎶
+## 👨‍💻 Sobre mim
+<!-- - 📚 Pós-graduando em **Cloud Computing & DevOps** - Faculdade Impacta -->
+- 🎓 Graduado em Ciência de Dados - **UFMS** (Universidade Federal de Mato Grosso do Sul)
+- 🐧 Administração de sistemas **Debian 13** e **Ubuntu Server** via **CLI**
+- 🏠 Mantenedor de **Homelab** e ambiente na **Oracle Cloud (OCI)** com serviços containerizados em **Docker**
+- 🛡️ Segurança e resiliência com hardening (**SSH** e **Fail2ban**), failover e backup ativo-passivo para servidor remoto
+- 🛠️ Trabalhando e estudando: **Docker, Nginx, Java, Spring Boot, PostgreSQL, Shell Script e Python (automação)**
+- 🎯 Próximos passos: **AWS, CI/CD (GitHub Actions), Terraform e certificação AWS Cloud Practitioner**
+- 💬 Movido a café ☕ e rock clássico 🎸 | Gateiro 😺 e contrabaixista em eterna fase de testes
 
 ---
+
 
 ## 💻 Tecnologias e Ferramentas
-
 <div align="center">
-  <img alt="Python" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img alt="Pandas" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg">
-  <img alt="NumPy" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg">
-  <img alt="PostgreSQL" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">
   <img alt="Linux" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg">
-  <img alt="Nginx" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg">
+  <img alt="Bash" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg">
   <img alt="Docker" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
+  <img alt="Java" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
+  <img alt="Spring" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg">
+  <img alt="PostgreSQL" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">
+  <img alt="Nginx" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg">
+  <img alt="Oracle" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg">
+ 
+  <img alt="Python" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
   <img alt="Git" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
-  <img alt="VSCode" height="35" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg">
 </div>
-
----
 
 ## 📊 Sequência de Contribuições
 
